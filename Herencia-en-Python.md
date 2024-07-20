@@ -99,3 +99,6 @@ class Animal:
     def sonido(self):
         raise NotImplementedError("Este método debe ser sobrescrito por las subclases")
 ~~~
+Fuentes: 
+https://pythondiario.com/2016/10/herencia-y-polimorfismo-en-python.html
+https://ellibrodepython.com/herencia-en-python
